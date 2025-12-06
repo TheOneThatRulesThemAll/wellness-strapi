@@ -1,0 +1,37 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_us_pages",
+  "info": {
+    "singularName": "about-us-page",
+    "pluralName": "about-us-pages",
+    "displayName": "[PAGE] About us",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo-single-page",
+      "required": true
+    },
+    "layout": {
+      "type": "dynamiczone",
+      "components": [
+        "aboutus.about-us",
+        "aboutus.second-text-image-section",
+        "aboutus.top-section",
+        "aboutus.first-text-image-section",
+        "homepage.category-slider"
+      ],
+      "required": true
+    }
+  }
+}

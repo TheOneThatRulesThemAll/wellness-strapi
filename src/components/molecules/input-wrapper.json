@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_molecules_input_wrappers",
+  "info": {
+    "displayName": "InputWrapper",
+    "icon": "stack"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "placeholder": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

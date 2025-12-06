@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_wmc_wmc_heroes",
+  "info": {
+    "displayName": "WMC Hero",
+    "icon": "star"
+  },
+  "options": {},
+  "attributes": {
+    "leftSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wmc.wmc-hero-section",
+      "required": true
+    },
+    "mainSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "rightSection": {
+      "type": "component",
+      "repeatable": false,
+      "component": "wmc.wmc-hero-section",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,38 @@
+name: Deploy staging
+
+on: [workflow_dispatch]
+
+jobs:
+  build-push-and-restart-staging:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v2
+
+      - name: Build and push image
+        run: |
+          mkdir /home/runner/.config/docker
+          touch /home/runner/.config/docker/daemon.json
+          echo '{"insecure-registries": ["${{ secrets.DOCKER_REGISTRY_URL }}"]}' > /home/runner/.config/docker/daemon.json
+          sudo sed -i '/ExecStart=/s/$/ --config-file=\/home\/runner\/.config\/docker\/daemon.json/' /lib/systemd/system/docker.service
+          sudo systemctl daemon-reload
+          sudo systemctl restart docker
+          docker login ${{ secrets.DOCKER_REGISTRY_URL }} -u ${{ secrets.DOCKER_REGISTRY_USERNAME }} -p ${{ secrets.DOCKER_REGISTRY_PASSWORD }}
+          docker build --tag ${{ secrets.DOCKER_REGISTRY_URL }}/${{ secrets.DOCKER_IMAGE_NAME }}:staging .
+          docker push ${{ secrets.DOCKER_REGISTRY_URL }}/${{ secrets.DOCKER_IMAGE_NAME }}:staging
+          docker logout
+
+      - name: Restart container
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USERNAME }}
+          password: ${{ secrets.SSH_PASSWORD }}
+          script: |
+            export DOCKER_REGISTRY=${{ secrets.DOCKER_REGISTRY_URL }}
+            export DOCKER_REGISTRY_USERNAME=${{ secrets.DOCKER_REGISTRY_USERNAME }}
+            export DOCKER_REGISTRY_PASSWORD=${{ secrets.DOCKER_REGISTRY_PASSWORD }}
+            cd ewelnessmag-docker-compose && git stash && git pull && cd staging && chmod u+x deploy-cms.sh && ./deploy-cms.sh
+            docker exec -t --user root registry bin/registry garbage-collect --delete-untagged /etc/docker/registry/config.yml
+            docker image prune --force
+            docker logout ${{ secrets.DOCKER_REGISTRY_URL }}

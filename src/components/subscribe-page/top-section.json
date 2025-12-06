@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_subscribe_page_top_sections",
+  "info": {
+    "displayName": "Top section"
+  },
+  "options": {},
+  "attributes": {
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "features": {
+      "displayName": "Top section feature",
+      "type": "component",
+      "repeatable": true,
+      "component": "subscribe-page.top-section-feature",
+      "required": true
+    }
+  }
+}

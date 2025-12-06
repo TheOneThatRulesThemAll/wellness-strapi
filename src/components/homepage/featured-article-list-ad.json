@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_homepage_FALA",
+  "info": {
+    "displayName": "Featured Article + list + ad",
+    "icon": "layer",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article"
+    },
+    "mainarticle": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::article.article"
+    },
+    "adsSet": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

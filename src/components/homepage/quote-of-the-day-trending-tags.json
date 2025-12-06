@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_homepage_quote_of_the_day_trending_tags",
+  "info": {
+    "displayName": "Quote Of The Day + Links",
+    "icon": "quote",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "quote": {
+      "type": "string",
+      "required": true
+    },
+    "author": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote-author",
+      "required": true
+    },
+    "links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "menu.direct-menu",
+      "required": true,
+      "min": 1,
+      "max": 8
+    }
+  }
+}

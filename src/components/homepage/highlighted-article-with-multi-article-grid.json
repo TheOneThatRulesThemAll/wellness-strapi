@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_homepage_HAWMAG",
+  "info": {
+    "displayName": "Highlighted Article with Multi-Article Grid",
+    "icon": "dashboard",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "featuredArticle": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::article.article"
+    },
+    "list": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article"
+    },
+    "grid": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article"
+    },
+    "adsSets": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

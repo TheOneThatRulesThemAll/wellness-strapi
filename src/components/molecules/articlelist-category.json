@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_molecules_articlelists_category",
+  "info": {
+    "displayName": "articlelistcategory",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "configuration": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "showArticleThumbnails": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

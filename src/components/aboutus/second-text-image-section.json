@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_aboutus_second_text_image_sections",
+  "info": {
+    "displayName": "Second text + image section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "buttonLabel": {
+      "type": "string",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "buttonLink": {
+      "type": "string"
+    }
+  }
+}

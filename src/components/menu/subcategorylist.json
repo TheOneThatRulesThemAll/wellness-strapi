@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_menu_subcategorylists",
+  "info": {
+    "displayName": "MenuSubcategoryList",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subcategories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::subcategory.subcategory"
+    }
+  }
+}

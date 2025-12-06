@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_wmc_wmc_hero_sections",
+  "info": {
+    "displayName": "WMC Hero Section",
+    "icon": "collapse"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "string",
+      "required": true
+    },
+    "configuration": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    }
+  }
+}

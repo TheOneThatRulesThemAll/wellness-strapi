@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_advertise_with_us_text_with_image_sections",
+  "info": {
+    "displayName": "Text with image section"
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    }
+  }
+}

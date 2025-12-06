@@ -1,0 +1,30 @@
+{
+  "kind": "collectionType",
+  "collectionName": "ads_sets",
+  "info": {
+    "singularName": "ads-set",
+    "pluralName": "ads-sets",
+    "displayName": "[AD] Sets",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "manualAds": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::manual-ad.manual-ad"
+    },
+    "adSenseAds": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ad-sense-ad.ad-sense-ad"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_newsletter_form_sections",
+  "info": {
+    "displayName": "Form section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "formTitle": {
+      "type": "string",
+      "required": true
+    },
+    "formBackground": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "inputEmail": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "button": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

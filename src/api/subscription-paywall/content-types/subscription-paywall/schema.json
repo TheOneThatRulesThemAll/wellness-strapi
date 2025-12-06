@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "subscription_paywalls",
+  "info": {
+    "singularName": "subscription-paywall",
+    "pluralName": "subscription-paywalls",
+    "displayName": "[SUBSCRIPTION] Paywall"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "topText": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "benefits": {
+      "displayName": "Benefits",
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.benefits"
+    }
+  }
+}

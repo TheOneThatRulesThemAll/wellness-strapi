@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_wellness_master_clubs",
+  "info": {
+    "singularName": "page-wellness-master-club",
+    "pluralName": "page-wellness-master-clubs",
+    "displayName": "[PAGE] Wellness Master Club",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo-single-page",
+      "required": true
+    },
+    "layout": {
+      "type": "dynamiczone",
+      "components": [
+        "homepage.ticker",
+        "molecules.ad-placement",
+        "homepage.category-slider",
+        "wmc.wmc-hero",
+        "wmc.wmc-trending-searches",
+        "category-page.highlighted-article-with-multi-article-grid",
+        "category-page.multi-article-grid-with-advertisements",
+        "category-page.horizontal-carousel-of-articles"
+      ]
+    }
+  }
+}

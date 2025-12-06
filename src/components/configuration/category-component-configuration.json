@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_configuration_CCCs",
+  "info": {
+    "displayName": "Category Component Configuration",
+    "icon": "cog",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "subcategory": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::subcategory.subcategory"
+    },
+    "maxArticles": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "displayCount": {
+      "type": "integer"
+    },
+    "lapInterval": {
+      "type": "integer",
+      "required": true,
+      "default": 30
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_aboutus_top_sections",
+  "info": {
+    "displayName": "Top Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "backgroundImage": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "header": {
+      "type": "string",
+      "required": true
+    },
+    "secondHeader": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    }
+  }
+}

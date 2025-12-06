@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_molecules_links_lists",
+  "info": {
+    "displayName": "Links list",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "links": {
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.link",
+      "required": true
+    },
+    "showOnSideFooter": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

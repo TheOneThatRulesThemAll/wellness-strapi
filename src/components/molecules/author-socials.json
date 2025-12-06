@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_molecules_author_socials",
+  "info": {
+    "displayName": "AuthorSocials",
+    "icon": "earth"
+  },
+  "options": {},
+  "attributes": {
+    "facebook": {
+      "type": "string",
+      "required": false
+    },
+    "x": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_newsletter_premium_information_sections",
+  "info": {
+    "displayName": "Premium Information Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "subtitle": {
+      "type": "string",
+      "required": true
+    },
+    "billingPeriod": {
+      "type": "string",
+      "default": "month",
+      "required": true
+    },
+    "description": {
+      "type": "string"
+    },
+    "benefits": {
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.short-text-list"
+    },
+    "stripePriceId": {
+      "type": "string",
+      "required": true
+    },
+    "button": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 1
+    }
+  }
+}

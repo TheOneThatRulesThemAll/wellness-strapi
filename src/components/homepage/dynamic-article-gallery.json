@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_homepage_dynamic_article_galleries",
+  "info": {
+    "displayName": "Dynamic Article Gallery",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "config": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.articles-configuration",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "thumbnailsize": {
+      "type": "enumeration",
+      "enum": ["small", "medium", "large"],
+      "default": "medium",
+      "required": true
+    },
+    "background": {
+      "type": "enumeration",
+      "enum": ["white", "gray"],
+      "default": "white",
+      "required": true
+    },
+    "leftcolumn": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.sidecolumn"
+    },
+    "rightcolumn": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.sidecolumn"
+    }
+  }
+}

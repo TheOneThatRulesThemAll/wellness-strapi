@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_subscribe_page_gift_card_options",
+  "info": {
+    "displayName": "Gift Card Option"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "stripePriceId": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "singleType",
+  "collectionName": "terms_of_uses",
+  "info": {
+    "singularName": "terms-of-use",
+    "pluralName": "terms-of-uses",
+    "displayName": "[PAGE] Terms of use",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "type": "text",
+      "required": true
+    },
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo-single-page",
+      "required": true
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "adsSet": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

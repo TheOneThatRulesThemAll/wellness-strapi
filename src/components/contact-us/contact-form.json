@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_contact_us_contact_forms",
+  "info": {
+    "displayName": "contactForm",
+    "icon": "user"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "submitButton": {
+      "type": "string",
+      "required": true
+    },
+    "inputEmail": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "inputSubject": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "inputMessage": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "inputTopic": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "topics": {
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.short-text-list",
+      "required": true,
+      "min": 1
+    }
+  }
+}

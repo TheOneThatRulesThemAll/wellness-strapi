@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_subscribe_page_frequently_asked_questions",
+  "info": {
+    "displayName": "Frequently Asked Questions",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "questions": {
+      "displayName": "FAQ Item",
+      "type": "component",
+      "repeatable": true,
+      "component": "subscribe-page.faq-item",
+      "required": true
+    }
+  }
+}

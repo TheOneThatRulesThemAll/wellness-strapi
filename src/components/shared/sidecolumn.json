@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_shared_sidecolumns",
+  "info": {
+    "displayName": "sidecolumn",
+    "icon": "cube",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "articlelist": {
+      "displayName": "articlelist",
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.articlelist"
+    },
+    "newsletterConfiguration": {
+      "displayName": "newsletter configuration",
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.newsletter-configuration"
+    },
+    "adsSets": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

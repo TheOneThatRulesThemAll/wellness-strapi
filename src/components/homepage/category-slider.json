@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_homepage_category_sliders",
+  "info": {
+    "displayName": "CategorySlider",
+    "icon": "grid",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "categories": {
+      "displayName": "Category Card",
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.category-card",
+      "required": true
+    }
+  }
+}

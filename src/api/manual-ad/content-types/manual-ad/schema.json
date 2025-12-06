@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "manual_ads",
+  "info": {
+    "singularName": "manual-ad",
+    "pluralName": "manual-ads",
+    "displayName": "[AD] Manual",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "text",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "pending",
+        "active",
+        "expired"
+      ],
+      "default": "pending",
+      "required": true
+    },
+    "media": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.ad-media",
+      "required": true
+    },
+    "mobileMedia": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.ad-media"
+    }
+  }
+}

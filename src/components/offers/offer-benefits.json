@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_offers_offer_benefits",
+  "info": {
+    "displayName": "Offer benefits"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

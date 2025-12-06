@@ -1,0 +1,25 @@
+{
+  "kind": "singleType",
+  "collectionName": "seo_backlinking_offers",
+  "info": {
+    "singularName": "seo-backlinking-offer",
+    "pluralName": "seo-backlinking-offers",
+    "displayName": "[SEO] Backlink Offers",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "offers": {
+      "displayName": "offers",
+      "type": "component",
+      "repeatable": true,
+      "component": "seo-backlinking.offers",
+      "max": 3,
+      "min": 0,
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_category_page_FAWSL",
+  "info": {
+    "displayName": "Featured Article with Side List",
+    "icon": "layout"
+  },
+  "options": {},
+  "attributes": {
+    "featuredArticles": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "sideList": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    }
+  }
+}

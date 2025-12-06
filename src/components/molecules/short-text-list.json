@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_molecules_short_text_lists",
+  "info": {
+    "displayName": "ShortTextList",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "entry": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

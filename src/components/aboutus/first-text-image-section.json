@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_aboutus_first_text_image_sections",
+  "info": {
+    "displayName": "First text + image section"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    }
+  }
+}

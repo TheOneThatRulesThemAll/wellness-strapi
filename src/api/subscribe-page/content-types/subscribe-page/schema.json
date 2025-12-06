@@ -1,0 +1,57 @@
+{
+  "kind": "singleType",
+  "collectionName": "subscribe_pages",
+  "info": {
+    "singularName": "subscribe-page",
+    "pluralName": "subscribe-pages",
+    "displayName": "[PAGE] Subscribe",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo-single-page",
+      "required": true
+    },
+    "topSection": {
+      "displayName": "Top section",
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.top-section",
+      "required": true
+    },
+    "textSection": {
+      "displayName": "Text section",
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.text-section",
+      "required": true
+    },
+    "offerSection": {
+      "displayName": "Offer section",
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.offer-section",
+      "required": true
+    },
+    "frequentlyAskedQuestions": {
+      "displayName": "Frequently Asked Questions",
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.frequently-asked-questions",
+      "required": true
+    },
+    "giftCardsSection": {
+      "displayName": "Gift Cards Section",
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.gift-cards-section",
+      "required": true
+    }
+  }
+}

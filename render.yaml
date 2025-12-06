@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: ewellness-cms
+    runtime: node
+    repo: https://github.com/Boring-Owl-Company/ewellnessmag-cms
+    branch: main
+    plan: standard
+    region: frankfurt
+    rootDir: .
+    healthCheckPath: /
+    buildCommand: yarn install && yarn build && yarn build-plugin
+    startCommand: yarn start
+    envVars:
+      - fromGroup: ewellnessmag-cms
+
+databases:
+  - name: ewellness-cms-postgres
+    region: frankfurt
+    plan: starter
+    databaseName: ewellness_cms_postgres
+    postgresMajorVersion: 15
+    ipAllowList: []

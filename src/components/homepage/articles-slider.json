@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_homepage_articles_sliders",
+  "info": {
+    "displayName": "Articles slider",
+    "icon": "apps"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article"
+    }
+  }
+}

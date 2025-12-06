@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_configuration_ew_ads",
+  "info": {
+    "displayName": "EW Ads",
+    "icon": "earth",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "defaultSideAds": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    },
+    "adsBetweenArticles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    },
+    "sideEndlessAds": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_configuration_subscription_offers",
+  "info": {
+    "displayName": "subscriptionOffer",
+    "icon": "star",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 1
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "mostPopular": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "stripePriceId": {
+      "type": "string",
+      "required": true
+    },
+    "ctaLabel": {
+      "type": "string"
+    },
+    "billingPeriod": {
+      "type": "string",
+      "required": true
+    },
+    "benefits": {
+      "displayName": "Offer benefits",
+      "type": "component",
+      "repeatable": true,
+      "component": "offers.offer-benefits",
+      "required": true
+    }
+  }
+}

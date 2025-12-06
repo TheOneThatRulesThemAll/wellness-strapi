@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_homepage_tickers",
+  "info": {
+    "displayName": "ticker",
+    "icon": "layer",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "mobileName": {
+      "type": "string"
+    }
+  }
+}

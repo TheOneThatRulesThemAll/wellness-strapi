@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_category_page_HCOA",
+  "info": {
+    "displayName": "Horizontal Carousel of Articles",
+    "icon": "grid",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "items": {
+      "displayName": "TopicItemCarousel",
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.topic-item-carousel"
+    }
+  }
+}

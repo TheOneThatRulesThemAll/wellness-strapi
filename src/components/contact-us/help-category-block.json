@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_contact_us_help_category_blocks",
+  "info": {
+    "displayName": "Help category block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "emailList": {
+      "type": "component",
+      "repeatable": true,
+      "component": "molecules.short-text-list",
+      "required": true,
+      "min": 1
+    }
+  }
+}

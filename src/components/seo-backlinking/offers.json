@@ -1,0 +1,52 @@
+{
+  "collectionName": "components_seo_backlinking_offers",
+  "info": {
+    "displayName": "offers",
+    "icon": "attachment",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "regularPrice": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "mostPopular": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "maxBacklinks": {
+      "type": "integer",
+      "required": true
+    },
+    "benefits": {
+      "displayName": "benefit",
+      "type": "component",
+      "repeatable": true,
+      "component": "seo-backlinking.benefit",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "uuid": {
+      "type": "text"
+    }
+  }
+}

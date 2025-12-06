@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_category_page_VALWDP",
+  "info": {
+    "displayName": "Vertical Article List with Detailed Preview",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "configuration": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "adsSets": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

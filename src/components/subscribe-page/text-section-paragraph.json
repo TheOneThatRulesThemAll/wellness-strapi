@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_subscribe_page_text_section_paragraphs",
+  "info": {
+    "displayName": "Text section paragraph"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

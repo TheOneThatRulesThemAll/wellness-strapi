@@ -1,0 +1,34 @@
+{
+  "kind": "singleType",
+  "collectionName": "menus",
+  "info": {
+    "singularName": "menu",
+    "pluralName": "menus",
+    "displayName": "Navmenu",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "logo": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "searchbarPlaceholder": {
+      "type": "string",
+      "required": true
+    },
+    "items": {
+      "type": "dynamiczone",
+      "components": [
+        "menu.expandable-menu",
+        "menu.direct-menu",
+        "menu.category-link"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_menu_expandable_menus",
+  "info": {
+    "displayName": "Expandable Menu",
+    "icon": "layer",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_subscribe_page_text_sections",
+  "info": {
+    "displayName": "Text section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "paragraphs": {
+      "displayName": "Text section paragraph",
+      "type": "component",
+      "repeatable": true,
+      "component": "subscribe-page.text-section-paragraph",
+      "required": true
+    }
+  }
+}

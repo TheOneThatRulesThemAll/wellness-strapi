@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_sidecolumn_left",
+  "info": {
+    "displayName": "left sidecolumn",
+    "icon": "cube",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "adsSets": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

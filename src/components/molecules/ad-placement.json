@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_molecules_ad_placements",
+  "info": {
+    "displayName": "AdPlacement",
+    "icon": "lightbulb",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "adsSet": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

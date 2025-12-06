@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_category_page_MAGWA",
+  "info": {
+    "displayName": "Multi-Article Grid with Advertisements",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "thumbnailsize": {
+      "type": "enumeration",
+      "enum": ["small", "medium", "large"],
+      "default": "medium",
+      "required": true
+    },
+    "configuration": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "leftcolumn": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.sidecolumn-left"
+    },
+    "rightcolumn": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.sidecolumn-category"
+    }
+  }
+}

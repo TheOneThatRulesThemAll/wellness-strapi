@@ -1,0 +1,26 @@
+{
+  "kind": "singleType",
+  "collectionName": "template_articles",
+  "info": {
+    "singularName": "template-article",
+    "pluralName": "template-articles",
+    "displayName": "[Default] Article Ads",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "EW": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.ew-ads"
+    },
+    "FF": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.ff-ads"
+    }
+  }
+}

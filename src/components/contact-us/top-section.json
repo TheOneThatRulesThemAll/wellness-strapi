@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_contact_us_top_sections",
+  "info": {
+    "displayName": "Top Section"
+  },
+  "options": {},
+  "attributes": {
+    "backgroundImage": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_molecules_benefits",
+  "info": {
+    "displayName": "Benefits",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

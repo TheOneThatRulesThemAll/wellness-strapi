@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_homepage_quote_of_the_days",
+  "info": {
+    "displayName": "quote of the day",
+    "icon": "quote",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "quote": {
+      "type": "string",
+      "required": true
+    },
+    "author": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.quote-author",
+      "required": true
+    }
+  }
+}

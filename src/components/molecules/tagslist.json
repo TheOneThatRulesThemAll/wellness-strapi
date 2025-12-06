@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_molecules_tagslists",
+  "info": {
+    "displayName": "tagslist",
+    "icon": "priceTag",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

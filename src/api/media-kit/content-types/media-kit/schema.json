@@ -1,0 +1,59 @@
+{
+  "kind": "singleType",
+  "collectionName": "media_kits",
+  "info": {
+    "singularName": "media-kit",
+    "pluralName": "media-kits",
+    "displayName": "[PAGE] Media Kit",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "mediaKit": {
+      "type": "component",
+      "repeatable": false,
+      "component": "media-kit.media-kit",
+      "required": true
+    },
+    "inputEmail": {
+      "displayName": "InputWrapper",
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "inputName": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper",
+      "required": true
+    },
+    "buttonLabel": {
+      "type": "string",
+      "required": true
+    },
+    "inputCompanyName": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper"
+    },
+    "inputWebsite": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper"
+    },
+    "inputPhoneNumber": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper"
+    },
+    "inputMarketSegment": {
+      "type": "component",
+      "repeatable": false,
+      "component": "molecules.input-wrapper"
+    }
+  }
+}

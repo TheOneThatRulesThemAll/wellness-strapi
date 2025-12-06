@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_molecules_ad_medias",
+  "info": {
+    "displayName": "AdMedia",
+    "icon": "landscape"
+  },
+  "options": {},
+  "attributes": {
+    "media": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "size": {
+      "type": "enumeration",
+      "enum": [
+        "w160xh600",
+        "w300xh125",
+        "w300xh250",
+        "w300xh600",
+        "w336xh280",
+        "w970xh90",
+        "w970xh250"
+      ],
+      "required": true
+    }
+  }
+}

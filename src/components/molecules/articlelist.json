@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_molecules_articlelists",
+  "info": {
+    "displayName": "articlelist",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "articles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::article.article"
+    },
+    "showArticleThumbnails": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    }
+  }
+}

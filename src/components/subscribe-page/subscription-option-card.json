@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_subscribe_page_subscription_option_cards",
+  "info": {
+    "displayName": "Subscription Option Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "price": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "mostPopularOption": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "stripePriceId": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

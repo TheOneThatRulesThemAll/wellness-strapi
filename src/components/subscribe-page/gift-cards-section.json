@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_subscribe_page_gift_cards_sections",
+  "info": {
+    "displayName": "Gift Cards Section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "cardOption1": {
+      "displayName": "Gift Card Option",
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.gift-card-option",
+      "required": true
+    },
+    "cardOption2": {
+      "type": "component",
+      "repeatable": false,
+      "component": "subscribe-page.gift-card-option",
+      "required": true
+    },
+    "cardOption3": {
+      "type": "component",
+      "repeatable": false,
+      "required": true,
+      "component": "subscribe-page.gift-card-option"
+    }
+  }
+}

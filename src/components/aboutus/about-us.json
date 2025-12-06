@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_aboutus_about_uses",
+  "info": {
+    "displayName": "Magazine images",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

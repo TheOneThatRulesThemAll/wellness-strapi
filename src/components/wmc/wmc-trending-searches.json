@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_wmc_wmc_trending_searches",
+  "info": {
+    "displayName": "WMC Trending Searches",
+    "icon": "search"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "string",
+      "required": true
+    },
+    "items": {
+      "type": "component",
+      "repeatable": true,
+      "component": "wmc.wmc-trending-search-result",
+      "required": true
+    }
+  }
+}

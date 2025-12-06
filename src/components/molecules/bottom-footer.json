@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_molecules_bottom_footers",
+  "info": {
+    "displayName": "Bottom footer",
+    "icon": "eye",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "copyrightText": {
+      "type": "string",
+      "required": true
+    },
+    "disclaimerText": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

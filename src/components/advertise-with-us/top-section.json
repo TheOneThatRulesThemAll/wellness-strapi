@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_advertise_with_us_top_sections",
+  "info": {
+    "displayName": "TopSection"
+  },
+  "options": {},
+  "attributes": {
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "backgroundImage": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    }
+  }
+}

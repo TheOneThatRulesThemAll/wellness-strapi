@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_category_page_FAWLGB",
+  "info": {
+    "displayName": "Featured Article With List Grid Between",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "featuredAndGrid": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "sideList": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_menu_menu_tag_lists",
+  "info": {
+    "displayName": "MenuTagList",
+    "icon": "bulletList",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "kind": "singleType",
+  "collectionName": "page_user_profiles",
+  "info": {
+    "singularName": "page-user-profile",
+    "pluralName": "page-user-profiles",
+    "displayName": "[PAGE] User profile",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo-single-page",
+      "required": true
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "rightSectionImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "advertiseTitle": {
+      "type": "text",
+      "required": true
+    },
+    "advertiseSubtitle": {
+      "type": "text",
+      "required": true
+    },
+    "advertiseFirstButtonText": {
+      "type": "text",
+      "required": true
+    },
+    "advertiseFirstButtonHref": {
+      "type": "text",
+      "required": true
+    },
+    "advertiseSecondButtonText": {
+      "type": "text",
+      "required": true
+    },
+    "advertiseSecondButtonHref": {
+      "type": "text",
+      "required": true
+    },
+    "offersTitle": {
+      "type": "text",
+      "required": true
+    },
+    "offersSubtitle": {
+      "type": "text",
+      "required": true
+    },
+    "allOffersLinkText": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

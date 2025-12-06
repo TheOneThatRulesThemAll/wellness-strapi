@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_molecules_quote_authors",
+  "info": {
+    "displayName": "QuoteAuthor",
+    "icon": "user"
+  },
+  "options": {},
+  "attributes": {
+    "fullname": {
+      "type": "string",
+      "required": true
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

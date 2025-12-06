@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_molecules_links",
+  "info": {
+    "displayName": "Link",
+    "icon": "attachment",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "href": {
+      "type": "string",
+      "required": true
+    },
+    "openInNewTab": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "showOnlyIcon": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    }
+  }
+}

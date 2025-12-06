@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_menu_category_links",
+  "info": {
+    "displayName": "CategoryLink",
+    "icon": "attachment"
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    }
+  }
+}

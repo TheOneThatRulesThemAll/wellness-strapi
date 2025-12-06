@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_configuration_ff_ads",
+  "info": {
+    "displayName": "FF Ads",
+    "icon": "earth",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "defaultSideAds": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    },
+    "adsBetweenArticles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::ads-set.ads-set"
+    }
+  }
+}

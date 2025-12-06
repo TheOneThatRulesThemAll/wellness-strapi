@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "[PAGE] Home",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "seo": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.seo-single-page",
+      "required": true
+    },
+    "layout": {
+      "type": "dynamiczone",
+      "components": [
+        "homepage.hero-section",
+        "homepage.articles-slider",
+        "homepage.ticker",
+        "homepage.article-gallery",
+        "molecules.ad-placement",
+        "homepage.quote-of-the-day-trending-tags",
+        "homepage.featured-article-list-ad",
+        "homepage.featured-articles-with-subtitles",
+        "homepage.category-slider",
+        "homepage.dynamic-article-gallery",
+        "homepage.highlighted-article-with-multi-article-grid"
+      ]
+    }
+  }
+}

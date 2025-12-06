@@ -1,0 +1,5 @@
+/**
+ * getmediakit service
+ */
+
+export default () => ({});

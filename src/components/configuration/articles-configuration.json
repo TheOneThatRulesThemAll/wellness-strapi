@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_config_articles_configs",
+  "info": {
+    "displayName": "ArticlesConfiguration",
+    "icon": "cog",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::category.category"
+    },
+    "paidContent": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "subcategories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::subcategory.subcategory"
+    },
+    "count": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "default": 4
+    }
+  }
+}

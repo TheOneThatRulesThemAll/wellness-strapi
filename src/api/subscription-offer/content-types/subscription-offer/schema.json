@@ -1,0 +1,28 @@
+{
+  "kind": "singleType",
+  "collectionName": "subscription_offers",
+  "info": {
+    "singularName": "subscription-offer",
+    "pluralName": "subscription-offers",
+    "displayName": "[SUBSCRIPTION] Offers",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "stripeProductId": {
+      "type": "string",
+      "required": true
+    },
+    "offers": {
+      "type": "component",
+      "repeatable": true,
+      "component": "configuration.subscription-offer",
+      "required": true,
+      "max": 3,
+      "min": 1
+    }
+  }
+}

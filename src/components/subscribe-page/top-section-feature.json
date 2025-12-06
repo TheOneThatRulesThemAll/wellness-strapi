@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_subscribe_page_top_section_features",
+  "info": {
+    "displayName": "Top section feature"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

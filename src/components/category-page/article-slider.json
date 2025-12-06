@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_category_page_article_sliders",
+  "info": {
+    "displayName": "ArticleSlider",
+    "icon": "filter"
+  },
+  "options": {},
+  "attributes": {
+    "configuration": {
+      "type": "component",
+      "repeatable": false,
+      "component": "configuration.category-component-configuration",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": false
+    }
+  }
+}

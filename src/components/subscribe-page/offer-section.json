@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_subscribe_page_offer_sections",
+  "info": {
+    "displayName": "Offer section",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "topText1": {
+      "type": "text",
+      "required": true
+    },
+    "topText2": {
+      "type": "text",
+      "required": true
+    },
+    "bottomText": {
+      "type": "text",
+      "required": true
+    }
+  }
+}
